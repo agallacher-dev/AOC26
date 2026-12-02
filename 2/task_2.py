@@ -22,7 +22,7 @@ start_idx = 0 # start from r
 waypaths_idxs = range(6)
 a_idxs = [waypaths.index(l) for l in a]
 
-def get_distances_from_current(current_idx: int, idxs_available: set[int], waypath_positions: int):
+def get_longest_distance_end_idx_pair(current_idx: int, idxs_available: set[int], waypath_positions: int):
     # find distance between current idx, and all idxs available with modulo waypath positions
     distances = [((potential_end_idx - current_idx) % waypath_positions or waypath_positions, potential_end_idx) for potential_end_idx in idxs_available] 
     # tuples sorted on the first value i.e. distance so max, then take potential end 
@@ -43,7 +43,7 @@ if __name__ == "__main__":
     # print(steps_taken)
     # FOR TWO:
     while a_idxs:
-        longest_distance, end_idx = get_distances_from_current(start_idx, set(a_idxs), waypath_positions=6)
+        longest_distance, end_idx = get_longest_distance_end_idx_pair(start_idx, set(a_idxs), waypath_positions=6)
         steps_taken+=longest_distance
         a_idxs.remove(end_idx)
         start_idx=end_idx

@@ -11,7 +11,7 @@ start_idx = 0 # start from r
 
 # ONE:
 
-# The starting idx 0, ending idx 6, starting idx 7 (0), ending idx 12 (0)
+# The starting idx 0, ending idx 6 (0), starting idx 6 (0), ending idx 12 (0)
 # once idx 5 reached -> 0, modulo 6 to see if destination has passed the end 
 # idx 3 (g) -> idx 2 (y) (2 - 3) = -1, -6 closest multiple of 6 < -1, -1--6 = 5
 

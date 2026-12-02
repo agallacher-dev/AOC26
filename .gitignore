@@ -1,0 +1,9 @@
+/graft/
+.ignore
+
+*_input.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
